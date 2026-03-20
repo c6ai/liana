@@ -23,7 +23,7 @@ nonblocking_shutdown = []
 [dependencies]
 liana = { path = "../liana" }
 # For managing transactions (it re-exports the bitcoin crate)
-miniscript = { version = "12.0", features = ["serde", "compiler", "base64"] }
+miniscript = { version = "13.0", features = ["serde", "compiler", "base64"] }
 
 # For Electrum backend.
 # We use a branch of the v1.0.0-alpha.13 tag, which corresponds to the bdk_electrum v0.15 crate,
